@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ - Atelier Clothes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="header-logo">
+                <a href="index.html">
+                    <span class="text-logo">ATELIER CLOTHES</span>
+                </a>
+            </div>
+            <div class="header-search">
+                <form action="#" method="GET" class="search-form">
+                    <input type="text" name="search" placeholder="Tìm kiếm sản phẩm bán áo tại đây...">
+                    <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+            </div>
+            <div class="header-actions">
+                <div class="account-widget">
+                    <i class="fa-regular fa-user"></i>
+                    <a href="#">Tài khoản</a>
+                </div>
+                <div class="cart-widget">
+                    <a href="#" class="cart-link">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <span class="cart-label">Giỏ hàng</span>
+                        <span class="cart-badge">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-navigation">
+            <div class="nav-container">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Trang chủ</a></li>
+                    <li class="menu-item-has-children">
+                        <a href="#" class="menu-link">Áo <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="sub-menu">
+                            <li><a href="aothun.html">Áo Thun Basic</a></li>
+                            <li><a href="aosomi.html">Áo Sơ Mi Canvas</a></li>
+                            <li><a href="aopolo.html">Áo Polo Oversize</a></li>
+                            <li><a href="aohoodie.html">Áo Hoodie Đen</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#" class="menu-link">Phụ kiện <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="sub-menu">
+                            <li><a href="phukien.html#khu-vuc-non">Nón Lưỡi Trai</a></li>
+                            <li><a href="phukien.html#khu-vuc-tui">Túi Tote Vải</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                        <a href="#" class="menu-link">Khuyến mãi <i class="fa-solid fa-angle-down"></i></a>
+                        <ul class="sub-menu">
+                            <li><a href="khuyenmai.html#xa-kho">Xả Kho Cuối Mùa</a></li>
+                            <li><a href="khuyenmai.html#dong-gia">Đồng Giá 99K</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="baitapth.html">Lab thực hành</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+        <div class="banner-slider">
+            <div class="slide-item" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/banner.jpg');">
+                <div class="banner-content">
+                    <h2>NEW ARRIVALS 2026</h2>
+                    <p>BST Áo thun & Sơ mi tối giản dẫn đầu xu hướng thị trường.</p>
+                    <a href="#" class="btn-action">KHÁM PHÁ NGAY</a>
+                </div>
+            </div>
+            <div class="slide-item" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/banner2.jpg');">
+                <div class="banner-content">
+                    <h2>SUMMER VIBES</h2>
+                    <p>Đón đầu xu hướng thời trang năng động và phóng khoáng.</p>
+                    <a href="#" class="btn-action">XEM BỘ SƯU TẬP</a>
+                </div>
+            </div>
+            <div class="slide-item" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/banner3.jpg');">
+                <div class="banner-content">
+                    <h2>EXCLUSIVE SALE</h2>
+                    <p>Ưu đãi lên đến 50% dành riêng cho thành viên.</p>
+                    <a href="#" class="btn-action">SĂN SALE NGAY</a>
+                </div>
+            </div>
+            <div class="slide-item" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/banner4.jpg');">
+                <div class="banner-content">
+                    <h2>ATELIER LOOKBOOK</h2>
+                    <p>Tối giản phong cách - Khẳng định cá tính riêng biệt.</p>
+                    <a href="#" class="btn-action">KHÁM PHÁ NGAY</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="content-wrapper">
+        <section class="product-section">
+            <div class="block-title">
+                <h3><i class="fa-solid fa-fire"></i> SẢN PHẨM BÁN CHẠY TUẦN NÀY</h3>
+            </div>
+            <div class="products-grid">
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/AoThun.jpg" alt="Áo Thun"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="aothun.html">Áo Thun Basic Trắng Oversize</a></h4>
+                        <div class="item-price-box"><span class="price-current">199.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/AoSoMi2.jpg" alt="Áo Sơ Mi"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="aosomi.html">Áo Sơ Mi Sọc Xanh Thanh Lịch</a></h4>
+                        <div class="item-price-box"><span class="price-current">340.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/AoPolo.jpg" alt="Áo Polo"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="aopolo.html">Áo Polo Classic Trơn Sành Điệu</a></h4>
+                        <div class="item-price-box"><span class="price-current">280.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/AoHoodie2.jpg" alt="Áo Hoodie"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="aohoodie.html">Áo Hoodie Chữ Họa Tiết Sau</a></h4>
+                        <div class="item-price-box"><span class="price-current">395.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/Non1.jpg" alt="Nón Lưỡi Trai"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="phukien.html#khu-vuc-non">Nón Kaki Minimalist Màu Kem</a></h4>
+                        <div class="item-price-box"><span class="price-current">150.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="product-item-card">
+                    <div class="item-thumb"><img src="images/Tui4.jpg" alt="Túi Tote"></div>
+                    <div class="item-body">
+                        <span class="item-brand">ATELIER</span>
+                        <h4 class="item-title"><a href="phukien.html#khu-vuc-tui">Túi Đeo Chéo Canvas Quai To</a></h4>
+                        <div class="item-price-box"><span class="price-current">145.000 ₫</span></div>
+                        <button class="btn-add-to-cart"><i class="fa-solid fa-cart-plus"></i> Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="newsletter-section">
+        <div class="newsletter-container">
+            <div class="newsletter-text">
+                <h4>Đăng Ký Nhận Bản Tin</h4>
+                <p>Để nhận thông tin mới nhất từ Atelier Clothes</p>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Nhập địa chỉ email của bạn...">
+                <button type="button">Đăng Ký</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-top-area">
+            <div class="footer-column brand-info">
+                <span class="footer-logo-text">ATELIER CLOTHES</span>
+                <p class="desc">Atelier Clothes đồ án website bán quần áo thời trang tối giản cuối kỳ môn học thực hành nhập môn web.</p>
+            </div>
+            <div class="footer-column store-info">
+                <h5>Thông tin</h5>
+                <p class="info-line"><strong>Địa chỉ:</strong> 180 Cao Lỗ, Phường 4, Quận 8, TP. Hồ Chí Minh</p>
+                <p class="info-line"><strong>Email:</strong> DH52302072@student.stu.edu.vn</p>
+                <p class="info-line"><strong>Điện thoại:</strong> 0339035021</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>Họ và tên: Lương Thị Huyền Trân | MSSV: DH52302072 | Lớp: D23_TH05 | Nhóm 6 Thứ 4 Ca 4</p>
+        </div>
+    </footer>
+
+</body>
+</html>
